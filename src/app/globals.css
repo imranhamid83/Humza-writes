@@ -80,6 +80,10 @@ body::before {
     );
 }
 
+.story-body p {
+  overflow-wrap: anywhere;
+}
+
 .story-body p + p {
   margin-top: 1.25rem;
 }

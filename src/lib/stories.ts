@@ -1,6 +1,6 @@
 import catalog from "@/data/stories.json";
 
-export type StoryMotif = "kite" | "map" | "moon" | "boat" | "star" | "watch";
+export type StoryMotif = "kite" | "map" | "moon" | "boat" | "star" | "watch" | "tv";
 
 export type Story = {
   slug: string;

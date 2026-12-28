@@ -3,7 +3,7 @@
     "name": "Humza",
     "age": 10,
     "tagline": "Stories, adventures, and ideas from a young writer.",
-    "welcome": "Welcome to my story shelf. I am Humza, and I like writing about time machines, flying cars, and the people who matter most.",
+    "welcome": "Welcome to my story shelf. I am Humza, and I like writing about time machines, daring rescues, and the people who matter most.",
     "about": "Humza is ten years old and already filling notebooks with adventures. This little website is a place to keep his stories safe, share them with family, and cheer him on every time he finishes a new one.",
     "grownupNote": "This site is looked after by Humza's family. Stories are published by a grown-up. There are no public comments, so kind notes can be shared with Humza in person."
   },
@@ -36,6 +36,44 @@
         "The next day I told my dad he hasn’t answered the question, and he replied with “Well I would like to go to the past. When I asked him why he just kept on saying it was a secret and that we had to go to another country before we time travel, I was confused but I still went on with it.",
         "Me and my father went to his home country and into his old house we found my dad’s father. My dad decided that his father should come as well, so we all went back into the past. I was still very confused and was curious why and what we were going to do in the past but then I saw it...",
         "There, sitting on a chair was my grandma. My dad and grandad started crying and so did I, and at that very moment I realized it’s not what or when, it’s who."
+      ]
+    },
+    {
+      "slug": "trapped",
+      "title": "Trapped",
+      "date": "2026-12-12",
+      "genre": "Adventure",
+      "blurb": "When Mum and Dad are sucked into the TV, Humza and Fabiha set off to bring them home.",
+      "cover": {
+        "from": "#1b2430",
+        "to": "#c44536",
+        "accent": "#f3d7a1",
+        "motif": "tv"
+      },
+      "paragraphs": [
+        "Once upon a time there was a family that were watching tv on their sofa. Suddenly, the tv crackled and a grotesque man appeared, which was half robot half man, and sucked the mother and father in the tv. ONE MONTH EARLIER a little boy called Neo (Humza’s friend, Humza is the family’s son) went missing, just then Humza realized what has happened! Humza knew they were probably going to be in Egypt as that was where Neo was (that’s what happens when you read the paper). Fabiha (the family’s daughter) knew about a ship heading there so they packed their gadgets and took off. The two of them snuck onto the ship and realized it was the wrong one, but they sailed far away by now. Then Humza saw a big biplane and it was leading to the sky, so they hopped on and because Fabiha was the oldest, she had to drive. FIVE HOURS LATER they landed in Egypt they were near the desert, so they decided to walk there. After a couple of minutes, they arrived at the half robot half man HQ (they decided Bob was his code name) so they went in, Humza said “wow this place is amazing”. “Quick, put your sticky boots on,” said Fabiha.",
+        "“Looks like there will be no floor ahead” she carried on.",
+        "“Sure thing,” said Humza.",
+        "“Wait, does that mean we get to walk on the ceiling?”",
+        "“Yes,”",
+        "“YESSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS!!!!”",
+        "“Shush they will hear us!”",
+        "“Right,”",
+        "They walked across the ceiling and got back the right way round and saw the jails. There were lots of prisoners there but then…",
+        "Fabiha and Humza had spotted their parents, they went over to them and asked if they were alright.",
+        "“Are you alright? “Asked Humza",
+        "“Yes” replied mum.",
+        "“Do you know where the keys are?” asked Fabiha.",
+        "“Yes, on that table” replied dad.",
+        "Humza rushed to get them. Fabiha unlocked the lock, which made a click sound.",
+        "CLICK",
+        "The other prisoners heard and begged to get out, but Humza just said.",
+        "“GET OUTTA HERE”",
+        "Dad chuckled and the said “That’s just cold”.",
+        "As they were walking through the hallway Bob came with his guards and they had a fight…",
+        "Humza went against Bob and the rest of the family were against the guards, suddenly, swords appeared, and the family used them; there were fierce grunts and chings from swords. The family killed guards, but the floor around Bob and Humza sunk so they couldn’t help Humza. Everyone was cheering Humza. Bob attacked, Humza defended, and Humza attacked bob defended this kept going till bob did an amazing move, got Humza to the floor, and pulled a gun out of his jacket and said, “It’s all over kid.”",
+        "” Are you sure about that.” came a voice a bullet shot and hit bob, Humza looked at the direction it came from.",
+        "It was his friend Neo."
       ]
     }
   ]
