@@ -92,25 +92,27 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="mx-auto w-full max-w-6xl px-5 py-12">
-        <div className="mb-8 flex items-end justify-between gap-4">
-          <div>
-            <p className="font-hand text-2xl text-[color:var(--forest)]">From the shelf</p>
-            <h2 className="font-display text-4xl">More stories to wander into</h2>
+      {rest.length > 0 ? (
+        <section className="mx-auto w-full max-w-6xl px-5 py-12">
+          <div className="mb-8 flex items-end justify-between gap-4">
+            <div>
+              <p className="font-hand text-2xl text-[color:var(--forest)]">From the shelf</p>
+              <h2 className="font-display text-4xl">More stories to wander into</h2>
+            </div>
+            <Link
+              href="/stories"
+              className="hidden rounded-full px-4 py-2 font-semibold text-[color:var(--amber)] hover:bg-[color:var(--paper-deep)] sm:inline-flex"
+            >
+              See all
+            </Link>
           </div>
-          <Link
-            href="/stories"
-            className="hidden rounded-full px-4 py-2 font-semibold text-[color:var(--amber)] hover:bg-[color:var(--paper-deep)] sm:inline-flex"
-          >
-            See all
-          </Link>
-        </div>
-        <div className="grid gap-6 md:grid-cols-3">
-          {rest.map((story) => (
-            <StoryCard key={story.slug} story={story} />
-          ))}
-        </div>
-      </section>
+          <div className="grid gap-6 md:grid-cols-3">
+            {rest.map((story) => (
+              <StoryCard key={story.slug} story={story} />
+            ))}
+          </div>
+        </section>
+      ) : null}
     </main>
   );
 }

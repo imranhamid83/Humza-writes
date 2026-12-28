@@ -42,6 +42,18 @@ function Motif({ motif, accent }: { motif: Story["cover"]["motif"]; accent: stri
     );
   }
 
+  if (motif === "watch") {
+    return (
+      <svg viewBox="0 0 120 120" className="h-24 w-24" aria-hidden="true">
+        <circle cx="60" cy="66" r="30" fill={accent} />
+        <circle cx="60" cy="66" r="22" fill="none" stroke="#3b2a1a" strokeWidth="3" opacity="0.35" />
+        <path d="M60 66 L60 50 M60 66 L74 72" stroke="#3b2a1a" strokeWidth="3" strokeLinecap="round" />
+        <rect x="54" y="24" width="12" height="12" rx="2" fill={accent} />
+        <path d="M50 20 H70" stroke={accent} strokeWidth="4" strokeLinecap="round" />
+      </svg>
+    );
+  }
+
   return (
     <svg viewBox="0 0 120 120" className="h-24 w-24" aria-hidden="true">
       <path
