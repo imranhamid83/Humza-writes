@@ -1,0 +1,127 @@
+{
+  "author": {
+    "name": "Humza",
+    "age": 10,
+    "tagline": "Stories, adventures, and ideas from a young writer.",
+    "welcome": "Welcome to my story shelf. I am Humza, and I like writing about brave kids, strange maps, and things that should not be able to fly... but do.",
+    "about": "Humza is ten years old and already filling notebooks with adventures. This little website is a place to keep his stories safe, share them with family, and cheer him on every time he finishes a new one.",
+    "grownupNote": "This site is looked after by Humza's family. Stories are published by a grown-up. There are no public comments, so kind notes can be shared with Humza in person."
+  },
+  "stories": [
+    {
+      "slug": "the-kite-that-would-not-come-down",
+      "title": "The Kite That Would Not Come Down",
+      "date": "2026-12-12",
+      "genre": "Adventure",
+      "blurb": "Humza builds a kite for the windy park. The kite has other plans.",
+      "cover": {
+        "from": "#1f4e5f",
+        "to": "#f0b35a",
+        "accent": "#fff4d6",
+        "motif": "kite"
+      },
+      "note": "I wrote this after a very windy Saturday. The kite was real. The talking part is extra.",
+      "paragraphs": [
+        "On Saturday the wind was so strong that the leaves ran races across the road. Humza stood in the park with a kite made of brown paper, blue string, and one very hopeful smile.",
+        "Dad held the tail. Humza held the string. The kite jumped once, twice, and then it shot up like it had remembered it was supposed to be a bird.",
+        "Higher, higher, higher. The kite became a tiny diamond above the trees. Humza laughed so hard his cheeks hurt.",
+        "Then the kite did something kites are not meant to do. It tugged. Not a little tug. A proper, I-have-somewhere-to-be tug.",
+        "Humza dug his shoes into the grass. The string hummed like a guitar. Across the sky, the kite wrote a wobbly line, as if it were spelling a secret.",
+        "\"Please come down,\" Humza called. \"We still have lunch.\"",
+        "The kite dipped, as if it had heard him. Then it climbed again, cheeky and bright.",
+        "A little girl on a scooter pointed. \"Your kite is waving!\"",
+        "Humza looked up. The kite was waving. Left, right, left, like a friend saying, Come on, follow me.",
+        "So Humza followed. Across the park, past the ice cream van, around the pond where the ducks looked personally offended by the wind. Dad jogged behind, holding the spare string and trying not to spill the sandwiches.",
+        "At the far gate the kite finally slowed. It floated down, gentle as a falling leaf, and landed in Humza's arms.",
+        "On the brown paper, in the corner, there was a tiny mark that had not been there before. It looked like a star.",
+        "Humza grinned. \"Next Saturday,\" he whispered, \"we go even higher.\"",
+        "The wind, being the wind, did not answer. But the kite string gave one last happy twitch, and that felt like a yes."
+      ]
+    },
+    {
+      "slug": "the-map-inside-the-library-book",
+      "title": "The Map Inside the Library Book",
+      "date": "2026-12-18",
+      "genre": "Mystery",
+      "blurb": "A library book falls open, and a folded map slides out onto the carpet.",
+      "cover": {
+        "from": "#3d2a4a",
+        "to": "#d9784a",
+        "accent": "#f6e7c1",
+        "motif": "map"
+      },
+      "note": "This one started because I love the quiet bit of the library, near the window.",
+      "paragraphs": [
+        "The library was the quietest place Humza knew, except when the baby story-time group arrived and the quiet packed its bags and left.",
+        "On Thursday afternoon Humza chose a book about islands. When he opened it, a square of old paper slipped out and landed on his shoe.",
+        "It was a map. Not a neat printed map. A hand-drawn one, with a dotted path, three trees, a crooked X, and the words: FOR THE BRAVE READER.",
+        "Humza looked around. The librarian was stamping books. Nobody else seemed to notice that an adventure had just fallen onto the carpet.",
+        "The dotted path started at the library door and went... well, it went everywhere. Past the water fountain. Around the poetry shelf. Under the table where the chess club argued in whispers.",
+        "Humza followed it. He felt a bit like a detective and a bit like someone who might get told off for wandering.",
+        "At the poetry shelf he found a bookmark shaped like a leaf. At the chess table he found a pencil with a chewed end. At the window he found a paper boat sitting in a sunbeam.",
+        "The last clue on the map said: LOOK WHERE STORIES SLEEP.",
+        "Humza frowned. Stories sleep on shelves, he thought. Then he saw it: the returns trolley, piled with books waiting to go home.",
+        "On top sat a small notebook with a blue cover. Inside, someone had written: If you found this, you are the brave reader. Please write the next page.",
+        "Humza sat down right there, map on his knees, and wrote about a kite, a library, and a boy who liked beginnings.",
+        "When he finished, he left the notebook on the trolley for the next reader. Then he stamped his island book, because some treasures you are allowed to take home."
+      ]
+    },
+    {
+      "slug": "the-night-the-moon-missed-the-bus",
+      "title": "The Night the Moon Missed the Bus",
+      "date": "2026-12-24",
+      "genre": "Funny",
+      "blurb": "The moon is late for night duty, and the street lamps have to fill in.",
+      "cover": {
+        "from": "#14213d",
+        "to": "#6c8cff",
+        "accent": "#ffe9a8",
+        "motif": "moon"
+      },
+      "note": "I made this up at bedtime, which is when the best silly ideas arrive.",
+      "paragraphs": [
+        "Most nights the moon is on time. It clocks in, hangs itself up, and does its glowing job without fuss.",
+        "But one Tuesday the moon missed the bus.",
+        "Nobody knows how a moon misses a bus. Maybe the bus was early. Maybe the moon was looking for its other sock. The important thing is that the sky stayed dark, and the street lamps had to hold a meeting.",
+        "\"We are only small lights,\" said the lamp outside Humza's house. \"We cannot be the moon. We do not even have craters.\"",
+        "\"We can try,\" said the lamp by the shop. \"If everyone shines a bit harder, perhaps nobody will notice.\"",
+        "So they tried. They shone until they buzzed. The pavement turned gold. A cat sat in the brightest patch and looked extremely important.",
+        "Humza opened his curtains. \"Why is the street pretending to be daytime?\"",
+        "The lamp outside his house flickered, which is lamp language for Please do not ask difficult questions.",
+        "Just then the moon arrived, puffing, holding a ticket and looking embarrassed. \"Sorry, sorry. Traffic. Also I took the scenic route around a cloud.\"",
+        "The street lamps sighed with relief and went back to being ordinary. The cat looked disappointed.",
+        "The moon climbed into its usual place and glowed extra brightly, as if to say thank you.",
+        "Humza waved. The moon, being polite, glowed a little warmer on his window.",
+        "And that is why, sometimes, if you look carefully, the street lamps still shine a tiny bit proud. They remember the night they saved the dark."
+      ]
+    },
+    {
+      "slug": "captain-of-the-puddle-sea",
+      "title": "Captain of the Puddle Sea",
+      "date": "2026-12-27",
+      "genre": "Fantasy",
+      "blurb": "After the rain, a puddle becomes an ocean, and a paper boat needs a captain.",
+      "cover": {
+        "from": "#0f3d3e",
+        "to": "#7dcea0",
+        "accent": "#f4f1de",
+        "motif": "boat"
+      },
+      "note": "Rainy days are good for writing. And for not wearing the shoes Mum just cleaned.",
+      "paragraphs": [
+        "The rain stopped, and the playground became a map of tiny seas.",
+        "Humza stood at the edge of the biggest puddle. In his pocket was a paper boat he had folded during maths, when the numbers were being particularly slow.",
+        "He set the boat on the water. It turned in a proud little circle, as if waiting for orders.",
+        "\"You need a captain,\" Humza said. He crouched down until the puddle looked enormous. In the reflection, the clouds sailed by like slow white ships.",
+        "A beetle marched along the rim. Two sparrows argued about a crumb. Somewhere a teacher called five more minutes, which is teacher language for nearly time to go in.",
+        "Humza whispered, \"Captain's log. Day one. The Puddle Sea is calm. The paper boat is brave. We are looking for the Island of Dry Socks.\"",
+        "The boat drifted toward a floating leaf. Humza decided the leaf was an island. He decided the ripple from a raindrop was a storm. He decided he was doing important work.",
+        "Then a gust of wind pushed the boat toward the drain, which is the most dangerous place in any puddle sea.",
+        "Humza stretched, wobbled, and rescued the boat with two fingers and a heroic splash that went straight into his sleeve.",
+        "\"Mission complete,\" he said, dripping and delighted.",
+        "On the way back to class he put the boat on the classroom windowsill to dry. It looked small again. Ordinary. Just paper.",
+        "But Humza knew the truth. Some oceans fit in a playground. Some captains wear school shoes. And some adventures only last until the bell, which is still long enough to matter."
+      ]
+    }
+  ]
+}
